@@ -1,0 +1,15 @@
+[
+  {
+    "id": 1,
+    "nome": "marcos",
+    "datanascimento": "1991-09-13",
+    "dataCadastro": "2025-08-01T03:22:35.344Z"
+  },
+  {
+    "id": 2,
+    "nome": "abraaão 2",
+    "datanascimento": "1991-10-10",
+    "dataCadastro": "2025-08-01T03:23:17.998Z",
+    "dataAtualizacao": "2025-08-01T03:23:46.696Z"
+  }
+]

@@ -1,0 +1,23 @@
+{
+  "name": "clientes",
+  "version": "1.0.0",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": ["clientes", "cadastro", "nodejs", "express"],
+  "author": "",
+  "license": "ISC",
+  "description": "Sistema de cadastro e consulta de clientes com Node.js e Express",
+  "engines": {
+    "node": ">=14.0.0",
+    "npm": ">=6.0.0"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^5.1.0",
+    "fs-extra": "^11.3.0"
+  }
+}
